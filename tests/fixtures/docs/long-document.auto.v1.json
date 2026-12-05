@@ -1,0 +1,353 @@
+{
+  "chunks": [
+    {
+      "chunk_index": 0,
+      "content_hash": "fef37ffcfb203aaf802f4a529a63cc99e06fc748101f58ad1791227a421fcb24",
+      "end_offset": 8,
+      "heading_path": "超大文档",
+      "start_offset": 0,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 1,
+      "content_hash": "d3dd025d2f00e19cf1494db4aaf6a4bf4eb1d4e9d6981618b091c96f491a012c",
+      "end_offset": 15,
+      "heading_path": "超大文档 > 超长行",
+      "start_offset": 8,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 2,
+      "content_hash": "6ab630594b4d0e9ecdb808140d4d2fa30f1a6e6cdb4da644ed69432749226442",
+      "end_offset": 2015,
+      "heading_path": "超大文档 > 超长行",
+      "start_offset": 15,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 3,
+      "content_hash": "6ab630594b4d0e9ecdb808140d4d2fa30f1a6e6cdb4da644ed69432749226442",
+      "end_offset": 4015,
+      "heading_path": "超大文档 > 超长行",
+      "start_offset": 2015,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 4,
+      "content_hash": "d8881f103d0f2eb19a794152537ff22831c0eed44a51a626de75135272737cd8",
+      "end_offset": 5017,
+      "heading_path": "超大文档 > 超长行",
+      "start_offset": 3895,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 5,
+      "content_hash": "1d0846ecd4c3116a8e83938ae72b89e5b0f768cc1b7199d9ed6847faa331eb6b",
+      "end_offset": 5035,
+      "heading_path": "超大文档 > 超长代码",
+      "start_offset": 5017,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 6,
+      "content_hash": "5c0e0ea421571c300b5df6aec0a118b5c3dc02e0683a546341d5efc689df2f58",
+      "end_offset": 7035,
+      "heading_path": "超大文档 > 超长代码",
+      "start_offset": 5035,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 7,
+      "content_hash": "33d14eb82cbc38a6b11ad59ecc7ff3a468cf7da854cbe85f6ea855cfb87446cb",
+      "end_offset": 7540,
+      "heading_path": "超大文档 > 超长代码",
+      "start_offset": 7035,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 8,
+      "content_hash": "bfa27c0a3c3d8e7f541e83e563b4e883175bb366493fbcb54181d05ff63af93d",
+      "end_offset": 7549,
+      "heading_path": "超大文档 > 超长表格",
+      "start_offset": 7541,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 9,
+      "content_hash": "89059f565b6750a9441dd4a9cbc55ca67e2458b0dcb51ca1a1c0eb71b5191bc3",
+      "end_offset": 9235,
+      "heading_path": "超大文档 > 超长表格",
+      "start_offset": 7549,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 10,
+      "content_hash": "a09a8511ea6edc73419cab681b46ee353e8b5c61886cd0faf566be181e226f5c",
+      "end_offset": 9264,
+      "heading_path": "超大文档 > Emoji 与组合字符",
+      "start_offset": 9236,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 11,
+      "content_hash": "3641a18f3ccd15df9c7018be676b514dde61ba8b652d3010b753261af2e906e6",
+      "end_offset": 9277,
+      "heading_path": "超大文档 > 标题1",
+      "start_offset": 9264,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 12,
+      "content_hash": "a605bf4fa1614caa25727bf23f089feb2205b91a57f5f9d8fef67eee909bd720",
+      "end_offset": 9290,
+      "heading_path": "超大文档 > 标题2",
+      "start_offset": 9277,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 13,
+      "content_hash": "5dde02610113981df9ac41a7bb82958ed72b97c4235c3bea455af617e4b7339c",
+      "end_offset": 9303,
+      "heading_path": "超大文档 > 标题3",
+      "start_offset": 9290,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 14,
+      "content_hash": "1874f4bd7c46372ed3e223db4242bdf7abc276fb35f3888960e9b3560474e247",
+      "end_offset": 9316,
+      "heading_path": "超大文档 > 标题4",
+      "start_offset": 9303,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 15,
+      "content_hash": "7f86e2cead09ff80acc7590dac3ff95a1a6d880cd1420cb3a697a714aa72e76b",
+      "end_offset": 9329,
+      "heading_path": "超大文档 > 标题5",
+      "start_offset": 9316,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 16,
+      "content_hash": "afd77c65080fd99bd88c48493e89f9a82722a095833d174343498f9ccda05c05",
+      "end_offset": 9342,
+      "heading_path": "超大文档 > 标题6",
+      "start_offset": 9329,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 17,
+      "content_hash": "3a6d2bb79d5eadf37e5f02ea9e5d96ac7b5624dd906bec19fae48c7b09136af1",
+      "end_offset": 9355,
+      "heading_path": "超大文档 > 标题7",
+      "start_offset": 9342,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 18,
+      "content_hash": "a009b0283b29ef8d10c7e888dcce93ad456ddcfc2dfa8fc059d8fd16af917915",
+      "end_offset": 9368,
+      "heading_path": "超大文档 > 标题8",
+      "start_offset": 9355,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 19,
+      "content_hash": "f120ef83e756d84169a80adc606f9b5f4ef61dca3f1fcc6fa4d3bd6aa5a6a87e",
+      "end_offset": 9381,
+      "heading_path": "超大文档 > 标题9",
+      "start_offset": 9368,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 20,
+      "content_hash": "b3aa072099243af88b0e17dcf2dd293b1b27637234baa24c61ae699473d4274c",
+      "end_offset": 9396,
+      "heading_path": "超大文档 > 标题10",
+      "start_offset": 9381,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 21,
+      "content_hash": "ce8b5e65ff6d03fa8c03b7253fd8f9c61353cb77a8164934b5751526e40d4bd7",
+      "end_offset": 9411,
+      "heading_path": "超大文档 > 标题11",
+      "start_offset": 9396,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 22,
+      "content_hash": "6d3ad3fef6e366d1dd7e8ac4c9f5b98e172135a6fcbf0a984b154936c4f2653c",
+      "end_offset": 9426,
+      "heading_path": "超大文档 > 标题12",
+      "start_offset": 9411,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 23,
+      "content_hash": "c9f886726139737ad01e8bf665494f9014148fd275b03ff495bf37f953cd2a02",
+      "end_offset": 9441,
+      "heading_path": "超大文档 > 标题13",
+      "start_offset": 9426,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 24,
+      "content_hash": "4b919bab149e2562514fd95afaa0fb27b2466cfd58509be5c12889545b23de27",
+      "end_offset": 9456,
+      "heading_path": "超大文档 > 标题14",
+      "start_offset": 9441,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 25,
+      "content_hash": "b7cf6a3cd929d79bf09e85064e03fdf7e69e60d78e6ea6d06beed3ff66ab795c",
+      "end_offset": 9471,
+      "heading_path": "超大文档 > 标题15",
+      "start_offset": 9456,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 26,
+      "content_hash": "1bb97aedbd9ea5e234f4e6b5702891efabee72f928c41416d5bb302728ad6ced",
+      "end_offset": 9486,
+      "heading_path": "超大文档 > 标题16",
+      "start_offset": 9471,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 27,
+      "content_hash": "689cab2613dbc8268d000ac5eea36d080d58396cdd49685cf1d1dd3de318d539",
+      "end_offset": 9501,
+      "heading_path": "超大文档 > 标题17",
+      "start_offset": 9486,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 28,
+      "content_hash": "18b64e588bfc75570ec5f31fc11da9b3144fd3cd3443a2f7560bfb90cf72e01b",
+      "end_offset": 9516,
+      "heading_path": "超大文档 > 标题18",
+      "start_offset": 9501,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 29,
+      "content_hash": "69e179eb3f81b4754636110b6a4fee8242333428cd3372789c2f187e15be94a1",
+      "end_offset": 9531,
+      "heading_path": "超大文档 > 标题19",
+      "start_offset": 9516,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 30,
+      "content_hash": "c869a7d1effab69ce8ef2161244b1c0054e464bfff81232c8ff3c74c678945e3",
+      "end_offset": 9546,
+      "heading_path": "超大文档 > 标题20",
+      "start_offset": 9531,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 31,
+      "content_hash": "fe192a3f6d14fff83f48dc99c4a2efd07c4a0d16fb551b7739623c5fa1ea022d",
+      "end_offset": 9561,
+      "heading_path": "超大文档 > 标题21",
+      "start_offset": 9546,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 32,
+      "content_hash": "82eb093b59779e7bb3a6d82d65385de72344941d7f3d90d43ef240fbd5f2844e",
+      "end_offset": 9576,
+      "heading_path": "超大文档 > 标题22",
+      "start_offset": 9561,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 33,
+      "content_hash": "386126af9d5e676f0b079d41a90a75f8bd35b22898bfbc9be4c9333ad6858ae6",
+      "end_offset": 9591,
+      "heading_path": "超大文档 > 标题23",
+      "start_offset": 9576,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 34,
+      "content_hash": "cbadf326fb57a427c702d1b8c068fc84fc2453c1bd4a99466eedc9be91033bbf",
+      "end_offset": 9606,
+      "heading_path": "超大文档 > 标题24",
+      "start_offset": 9591,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 35,
+      "content_hash": "6ab3f318ed537c3f02ffc348159f4315f0afcd537df7cf838f61d352ca6b6220",
+      "end_offset": 9621,
+      "heading_path": "超大文档 > 标题25",
+      "start_offset": 9606,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 36,
+      "content_hash": "ef148965816b60680dec1f53da99b36c240c5ec44a538f572eea910a3e1bf376",
+      "end_offset": 9636,
+      "heading_path": "超大文档 > 标题26",
+      "start_offset": 9621,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 37,
+      "content_hash": "ed103589ae0f96beb7d416e1006db2b44992919385f22319c6473013b822f86a",
+      "end_offset": 9651,
+      "heading_path": "超大文档 > 标题27",
+      "start_offset": 9636,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 38,
+      "content_hash": "a3734fc361306842db358b74b1dadab183fb0599813576b91bbe4b79ddea8166",
+      "end_offset": 9666,
+      "heading_path": "超大文档 > 标题28",
+      "start_offset": 9651,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 39,
+      "content_hash": "b9f74a4257bfe8f63db9149bdcde2f9d2617efcf36904fe43039ec822a741daf",
+      "end_offset": 9681,
+      "heading_path": "超大文档 > 标题29",
+      "start_offset": 9666,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 40,
+      "content_hash": "47caa1dfb9309937fcc2f751d4422388aaa8feda485ae9bd34d6448b6c1bb846",
+      "end_offset": 9695,
+      "heading_path": "超大文档 > 标题30",
+      "start_offset": 9681,
+      "synthetic_prefix": false
+    }
+  ],
+  "fixture": "long-document.md",
+  "params": {
+    "chunker_fingerprint": "0a845ef523972b1f2fd248302afc16a75a447242a321722a339c0491bd057fd7",
+    "max": 2000,
+    "min": 100,
+    "overlap": 120,
+    "separators": [
+      "\n\n",
+      "\n",
+      "。",
+      "！",
+      "？",
+      "；",
+      ". ",
+      "! ",
+      "? ",
+      "; "
+    ],
+    "size": 800
+  },
+  "strategy": "auto"
+}

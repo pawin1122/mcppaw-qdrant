@@ -1,0 +1,326 @@
+{
+  "$defs": {
+    "DownloadDocumentData": {
+      "discriminator": {
+        "mapping": {
+          "NOT_FOUND": "#/$defs/DownloadNotFoundState",
+          "document": "#/$defs/DownloadDocumentState"
+        },
+        "propertyName": "state"
+      },
+      "oneOf": [
+        {
+          "$ref": "#/$defs/DownloadDocumentState"
+        },
+        {
+          "$ref": "#/$defs/DownloadNotFoundState"
+        }
+      ],
+      "title": "DownloadDocumentData"
+    },
+    "DownloadDocumentState": {
+      "additionalProperties": false,
+      "properties": {
+        "collection": {
+          "title": "Collection",
+          "type": "string"
+        },
+        "content": {
+          "title": "Content",
+          "type": "string"
+        },
+        "content_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Content Hash",
+          "type": "string"
+        },
+        "document_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Document Id",
+          "type": "string"
+        },
+        "encoding": {
+          "const": "utf-8",
+          "title": "Encoding",
+          "type": "string"
+        },
+        "filename": {
+          "title": "Filename",
+          "type": "string"
+        },
+        "has_more": {
+          "title": "Has More",
+          "type": "boolean"
+        },
+        "hash_algorithm": {
+          "const": "sha256",
+          "title": "Hash Algorithm",
+          "type": "string"
+        },
+        "knowledge_base": {
+          "title": "Knowledge Base",
+          "type": "string"
+        },
+        "mime_type": {
+          "title": "Mime Type",
+          "type": "string"
+        },
+        "next_cursor": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Next Cursor"
+        },
+        "normalized_bytes": {
+          "title": "Normalized Bytes",
+          "type": "integer"
+        },
+        "page_bytes": {
+          "title": "Page Bytes",
+          "type": "integer"
+        },
+        "page_index": {
+          "minimum": 1,
+          "title": "Page Index",
+          "type": "integer"
+        },
+        "size_bytes": {
+          "title": "Size Bytes",
+          "type": "integer"
+        },
+        "state": {
+          "const": "document",
+          "title": "State",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "total_bytes": {
+          "title": "Total Bytes",
+          "type": "integer"
+        },
+        "total_chars": {
+          "title": "Total Chars",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "state",
+        "knowledge_base",
+        "collection",
+        "document_id",
+        "filename",
+        "title",
+        "content",
+        "encoding",
+        "mime_type",
+        "size_bytes",
+        "normalized_bytes",
+        "content_hash",
+        "hash_algorithm",
+        "page_index",
+        "page_bytes",
+        "total_chars",
+        "total_bytes",
+        "has_more",
+        "next_cursor"
+      ],
+      "title": "DownloadDocumentState",
+      "type": "object"
+    },
+    "DownloadNotFoundState": {
+      "additionalProperties": false,
+      "properties": {
+        "collection": {
+          "title": "Collection",
+          "type": "string"
+        },
+        "document_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Document Id",
+          "type": "string"
+        },
+        "knowledge_base": {
+          "title": "Knowledge Base",
+          "type": "string"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        },
+        "state": {
+          "const": "NOT_FOUND",
+          "title": "State",
+          "type": "string"
+        }
+      },
+      "required": [
+        "state",
+        "knowledge_base",
+        "collection",
+        "document_id",
+        "message"
+      ],
+      "title": "DownloadNotFoundState",
+      "type": "object"
+    },
+    "ErrorBody": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/ErrorCode"
+        },
+        "details": {
+          "additionalProperties": {
+            "$ref": "#/$defs/JSONValue"
+          },
+          "title": "Details",
+          "type": "object"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        },
+        "retryable": {
+          "title": "Retryable",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "code",
+        "message",
+        "retryable",
+        "details"
+      ],
+      "title": "ErrorBody",
+      "type": "object"
+    },
+    "ErrorCode": {
+      "enum": [
+        "CONFIG_INVALID",
+        "ORIGIN_REJECTED",
+        "REQUEST_TOO_LARGE",
+        "QDRANT_REQUEST_TOO_LARGE",
+        "REQUEST_TIMEOUT",
+        "BUSY",
+        "INTERNAL_ERROR",
+        "INVALID_ARGUMENT",
+        "INVALID_CURSOR",
+        "UNSUPPORTED_FILE_TYPE",
+        "UNSUPPORTED_ENCODING",
+        "EMPTY_CONTENT",
+        "FILE_TOO_LARGE",
+        "CHUNKING_FAILED",
+        "CONFLICT",
+        "DUPLICATE",
+        "QDRANT_UNAVAILABLE",
+        "QDRANT_AUTH_FAILED",
+        "QDRANT_TLS_ERROR",
+        "QDRANT_TIMEOUT",
+        "QDRANT_ERROR",
+        "COLLECTION_NOT_FOUND",
+        "COLLECTION_INCOMPATIBLE",
+        "MANIFEST_MISSING",
+        "SCHEMA_MISMATCH",
+        "DIMENSION_MISMATCH",
+        "CHUNKER_MISMATCH",
+        "DATA_INCONSISTENT",
+        "MODEL_MISMATCH",
+        "EMBEDDING_UNAVAILABLE",
+        "EMBEDDING_TIMEOUT",
+        "EMBEDDING_BAD_RESPONSE",
+        "RERANK_UNAVAILABLE",
+        "RERANK_TIMEOUT",
+        "RERANK_BAD_RESPONSE",
+        "CHANNEL_CIRCUIT_OPEN"
+      ],
+      "title": "ErrorCode",
+      "type": "string"
+    },
+    "ErrorEnvelope": {
+      "additionalProperties": false,
+      "properties": {
+        "error": {
+          "$ref": "#/$defs/ErrorBody"
+        },
+        "ok": {
+          "const": false,
+          "title": "Ok",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "ok",
+        "error"
+      ],
+      "title": "ErrorEnvelope",
+      "type": "object"
+    },
+    "JSONValue": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "integer"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "boolean"
+        },
+        {
+          "items": {
+            "$ref": "#/$defs/JSONValue"
+          },
+          "type": "array"
+        },
+        {
+          "additionalProperties": {
+            "$ref": "#/$defs/JSONValue"
+          },
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "SuccessEnvelope_DownloadDocumentData_": {
+      "additionalProperties": false,
+      "properties": {
+        "data": {
+          "$ref": "#/$defs/DownloadDocumentData"
+        },
+        "ok": {
+          "const": true,
+          "title": "Ok",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "ok",
+        "data"
+      ],
+      "title": "SuccessEnvelope[DownloadDocumentData]",
+      "type": "object"
+    }
+  },
+  "anyOf": [
+    {
+      "$ref": "#/$defs/SuccessEnvelope_DownloadDocumentData_"
+    },
+    {
+      "$ref": "#/$defs/ErrorEnvelope"
+    }
+  ],
+  "type": "object"
+}

@@ -1,0 +1,57 @@
+{
+  "chunks": [
+    {
+      "chunk_index": 0,
+      "content_hash": "c98ce5e4b569b4f4fed261ffd1cdc2f4d70034a9c1f0d6e6d8d067edaeead8ca",
+      "end_offset": 8,
+      "heading_path": "会议纪要",
+      "start_offset": 0,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 1,
+      "content_hash": "616e18793a12d95492713ac1c49f614a7400522be4021edfb7d99114683ebbe1",
+      "end_offset": 57,
+      "heading_path": "会议纪要 > 背景",
+      "start_offset": 8,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 2,
+      "content_hash": "794c5f32f5ad9d476c49b92aaf2e34a7e716d581d2d38d7b6498503f4b6fb0e7",
+      "end_offset": 293,
+      "heading_path": "会议纪要 > 议题与结论",
+      "start_offset": 57,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 3,
+      "content_hash": "b56943badf9babbccf09ee0262406048549ffa9012f7aada95107af610be66a7",
+      "end_offset": 339,
+      "heading_path": "会议纪要 > 后续行动",
+      "start_offset": 293,
+      "synthetic_prefix": false
+    }
+  ],
+  "fixture": "meeting-notes.md",
+  "params": {
+    "chunker_fingerprint": "0a845ef523972b1f2fd248302afc16a75a447242a321722a339c0491bd057fd7",
+    "max": 2000,
+    "min": 100,
+    "overlap": 120,
+    "separators": [
+      "\n\n",
+      "\n",
+      "。",
+      "！",
+      "？",
+      "；",
+      ". ",
+      "! ",
+      "? ",
+      "; "
+    ],
+    "size": 800
+  },
+  "strategy": "auto"
+}

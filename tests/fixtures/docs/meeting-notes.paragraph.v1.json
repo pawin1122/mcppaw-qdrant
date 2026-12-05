@@ -1,0 +1,33 @@
+{
+  "chunks": [
+    {
+      "chunk_index": 0,
+      "content_hash": "294be870d4e879349d283e06085571b4c5ecc11c507eba9af338d03267871819",
+      "end_offset": 339,
+      "heading_path": "",
+      "start_offset": 0,
+      "synthetic_prefix": false
+    }
+  ],
+  "fixture": "meeting-notes.md",
+  "params": {
+    "chunker_fingerprint": "a8be9d171625a491a4ee792027ba6bea49b1232f12f30b6d0c73e683b5a21e70",
+    "max": 2000,
+    "min": 100,
+    "overlap": 120,
+    "separators": [
+      "\n\n",
+      "\n",
+      "。",
+      "！",
+      "？",
+      "；",
+      ". ",
+      "! ",
+      "? ",
+      "; "
+    ],
+    "size": 800
+  },
+  "strategy": "paragraph"
+}

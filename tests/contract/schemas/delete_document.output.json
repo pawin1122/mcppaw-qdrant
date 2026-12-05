@@ -1,0 +1,208 @@
+{
+  "$defs": {
+    "DeleteDocumentData": {
+      "additionalProperties": false,
+      "properties": {
+        "chunks_before": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Chunks Before"
+        },
+        "collection": {
+          "title": "Collection",
+          "type": "string"
+        },
+        "deleted": {
+          "title": "Deleted",
+          "type": "boolean"
+        },
+        "document_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Document Id",
+          "type": "string"
+        },
+        "existed_before": {
+          "title": "Existed Before",
+          "type": "boolean"
+        },
+        "knowledge_base": {
+          "title": "Knowledge Base",
+          "type": "string"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        }
+      },
+      "required": [
+        "knowledge_base",
+        "collection",
+        "document_id",
+        "deleted",
+        "existed_before",
+        "chunks_before",
+        "message"
+      ],
+      "title": "DeleteDocumentData",
+      "type": "object"
+    },
+    "ErrorBody": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/ErrorCode"
+        },
+        "details": {
+          "additionalProperties": {
+            "$ref": "#/$defs/JSONValue"
+          },
+          "title": "Details",
+          "type": "object"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        },
+        "retryable": {
+          "title": "Retryable",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "code",
+        "message",
+        "retryable",
+        "details"
+      ],
+      "title": "ErrorBody",
+      "type": "object"
+    },
+    "ErrorCode": {
+      "enum": [
+        "CONFIG_INVALID",
+        "ORIGIN_REJECTED",
+        "REQUEST_TOO_LARGE",
+        "QDRANT_REQUEST_TOO_LARGE",
+        "REQUEST_TIMEOUT",
+        "BUSY",
+        "INTERNAL_ERROR",
+        "INVALID_ARGUMENT",
+        "INVALID_CURSOR",
+        "UNSUPPORTED_FILE_TYPE",
+        "UNSUPPORTED_ENCODING",
+        "EMPTY_CONTENT",
+        "FILE_TOO_LARGE",
+        "CHUNKING_FAILED",
+        "CONFLICT",
+        "DUPLICATE",
+        "QDRANT_UNAVAILABLE",
+        "QDRANT_AUTH_FAILED",
+        "QDRANT_TLS_ERROR",
+        "QDRANT_TIMEOUT",
+        "QDRANT_ERROR",
+        "COLLECTION_NOT_FOUND",
+        "COLLECTION_INCOMPATIBLE",
+        "MANIFEST_MISSING",
+        "SCHEMA_MISMATCH",
+        "DIMENSION_MISMATCH",
+        "CHUNKER_MISMATCH",
+        "DATA_INCONSISTENT",
+        "MODEL_MISMATCH",
+        "EMBEDDING_UNAVAILABLE",
+        "EMBEDDING_TIMEOUT",
+        "EMBEDDING_BAD_RESPONSE",
+        "RERANK_UNAVAILABLE",
+        "RERANK_TIMEOUT",
+        "RERANK_BAD_RESPONSE",
+        "CHANNEL_CIRCUIT_OPEN"
+      ],
+      "title": "ErrorCode",
+      "type": "string"
+    },
+    "ErrorEnvelope": {
+      "additionalProperties": false,
+      "properties": {
+        "error": {
+          "$ref": "#/$defs/ErrorBody"
+        },
+        "ok": {
+          "const": false,
+          "title": "Ok",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "ok",
+        "error"
+      ],
+      "title": "ErrorEnvelope",
+      "type": "object"
+    },
+    "JSONValue": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "integer"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "boolean"
+        },
+        {
+          "items": {
+            "$ref": "#/$defs/JSONValue"
+          },
+          "type": "array"
+        },
+        {
+          "additionalProperties": {
+            "$ref": "#/$defs/JSONValue"
+          },
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "SuccessEnvelope_DeleteDocumentData_": {
+      "additionalProperties": false,
+      "properties": {
+        "data": {
+          "$ref": "#/$defs/DeleteDocumentData"
+        },
+        "ok": {
+          "const": true,
+          "title": "Ok",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "ok",
+        "data"
+      ],
+      "title": "SuccessEnvelope[DeleteDocumentData]",
+      "type": "object"
+    }
+  },
+  "anyOf": [
+    {
+      "$ref": "#/$defs/SuccessEnvelope_DeleteDocumentData_"
+    },
+    {
+      "$ref": "#/$defs/ErrorEnvelope"
+    }
+  ],
+  "type": "object"
+}

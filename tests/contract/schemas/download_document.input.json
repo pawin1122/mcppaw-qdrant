@@ -1,0 +1,40 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "cursor": {
+      "anyOf": [
+        {
+          "maxLength": 4096,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Cursor"
+    },
+    "document_id": {
+      "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+      "title": "Document Id",
+      "type": "string"
+    },
+    "page_size": {
+      "anyOf": [
+        {
+          "maximum": 262144,
+          "minimum": 4096,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Page Size"
+    }
+  },
+  "required": [
+    "document_id"
+  ],
+  "title": "DownloadDocumentInput",
+  "type": "object"
+}

@@ -1,0 +1,182 @@
+# Full valid configuration for tests. Fake values only.
+
+[instance]
+id = "11111111-1111-4111-8111-111111111111"
+
+[knowledge_base]
+name = "完整示例知识库"
+
+[qdrant]
+url = "http://127.0.0.1:6333/"
+api_key = "${ENV:MCPPAW_TEST_QDRANT_KEY}"
+collection = ""
+vector_name = "dense"
+distance = "Cosine"
+schema_version = 1
+timeout_ms = 5000
+batch_size = 64
+max_request_bytes = 29360128
+prefer_grpc = false
+tls_verify = true
+tls_ca_file = ""
+auto_create = true
+
+[transport]
+mode = "stdio"
+
+[http]
+host = "127.0.0.1"
+port = 8787
+path = "/mcp"
+allowed_origins = ["http://127.0.0.1:8787"]
+max_body_bytes = 25165824
+shutdown_grace_ms = 10000
+
+[[channels]]
+name = "embedding-primary"
+base_url = "http://127.0.0.1:18080"
+api_key = "${ENV:MCPPAW_TEST_EMBEDDING_KEY}"
+protocol = "openai_embeddings"
+capabilities = ["embedding"]
+embedding_model = "fake-embedding-model"
+embedding_dim = 1024
+encoding_format = "float"
+batch_size = 16
+timeout_ms = 30000
+enabled = true
+
+[[channels]]
+name = "rerank-primary"
+base_url = "http://127.0.0.1:18081"
+api_key = ""
+protocol = "cohere_jina_rerank"
+capabilities = ["rerank"]
+rerank_model = "fake-rerank-model"
+top_n = 0
+return_documents = false
+timeout_ms = 30000
+enabled = true
+
+[embedding]
+channel = "embedding-primary"
+fallback_channels = []
+model = "fake-embedding-model"
+dim = 1024
+batch_size = 16
+query_timeout_ms = 5000
+batch_timeout_ms = 30000
+max_input = 32768
+encoding_format = "float"
+max_length = 0
+truncation = true
+normalize = false
+query_prefix = ""
+document_prefix = ""
+revision = "rev-1"
+quantization = "none"
+send_dimensions = false
+probe_on_startup = false
+probe_timeout_ms = 5000
+
+[rerank]
+enabled = true
+channel = "rerank-primary"
+fallback_channels = []
+model = "fake-rerank-model"
+return_documents = false
+max_length = 0
+timeout_ms = 8000
+failure_policy = "degrade"
+candidate_limit = 20
+max_documents = 100
+probe_on_startup = false
+
+[upload]
+max_bytes = 1048576
+
+[chunk]
+strategy = "auto"
+size = 800
+overlap = 120
+min = 100
+max = 2000
+
+[retrieval]
+candidate_limit = 40
+top_k = 10
+score_threshold = 0.2
+max_query_chars = 4000
+find_limit = 20
+list_limit = 20
+scan_limit = 10000
+list_tie_buffer = 256
+
+[find]
+backend = "scroll"
+
+[dedup]
+enabled = true
+
+[processing]
+stale_timeout = 900000
+heartbeat_interval_ms = 0
+
+[consistency]
+window_ms = 0
+
+[compat]
+recheck_interval_ms = 60000
+
+[recovery]
+batch_size = 100
+failed_cleanup_after_ms = 300000
+
+[request]
+timeout_ms = 60000
+upload_timeout_ms = 300000
+total_timeout_ms = 900000
+
+[timeouts]
+startup_check_ms = 5000
+doctor_check_ms = 5000
+recovery_ms = 60000
+
+[retry]
+max_attempts = 3
+initial_backoff_ms = 250
+max_backoff_ms = 4000
+multiplier = 2.0
+jitter_ratio = 0.2
+retry_on_status = [429, 500, 502, 503, 504]
+respect_retry_after = true
+
+[circuit_breaker]
+enabled = true
+failure_threshold = 5
+open_duration_ms = 30000
+half_open_max_calls = 1
+success_threshold = 2
+
+[concurrency]
+max_sessions = 16
+max_tool_calls = 8
+max_provider_calls = 8
+max_qdrant_calls = 8
+acquire_timeout_ms = 5000
+
+[log]
+level = "DEBUG"
+destination = ["stderr", "file"]
+file = ""
+max_bytes = 10485760
+backup_count = 5
+slow_ms = 1000
+
+[health]
+enabled = true
+interval_ms = 60000
+
+[security]
+extra_redact_patterns = []
+require_https_channels = false
+max_error_detail_chars = 300

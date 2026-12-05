@@ -1,0 +1,25 @@
+# Invalid: stdio transport must not log to stdout.
+
+[knowledge_base]
+name = "团队知识库"
+
+[qdrant]
+url = "http://127.0.0.1:6333"
+
+[transport]
+mode = "stdio"
+
+[log]
+destination = ["stdout"]
+
+[[channels]]
+name = "embedding-primary"
+base_url = "http://127.0.0.1:18080"
+protocol = "openai_embeddings"
+capabilities = ["embedding"]
+embedding_model = "fake-embedding-model"
+
+[embedding]
+channel = "embedding-primary"
+model = "fake-embedding-model"
+dim = 0

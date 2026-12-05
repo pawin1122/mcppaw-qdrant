@@ -1,0 +1,33 @@
+{
+  "chunks": [
+    {
+      "chunk_index": 0,
+      "content_hash": "529571c9a62365f684ae0bf45ede8b2111d30be515eac7ce0cfc4b06e65ca9a2",
+      "end_offset": 112,
+      "heading_path": "",
+      "start_offset": 0,
+      "synthetic_prefix": false
+    }
+  ],
+  "fixture": "notes.txt",
+  "params": {
+    "chunker_fingerprint": "d56212f5bbbe7b4f12c0690a2574b63653ddbe07a5089733ad32beb9b69562bf",
+    "max": 2000,
+    "min": 100,
+    "overlap": 120,
+    "separators": [
+      "\n\n",
+      "\n",
+      "。",
+      "！",
+      "？",
+      "；",
+      ". ",
+      "! ",
+      "? ",
+      "; "
+    ],
+    "size": 800
+  },
+  "strategy": "markdown"
+}

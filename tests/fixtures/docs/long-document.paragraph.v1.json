@@ -1,0 +1,89 @@
+{
+  "chunks": [
+    {
+      "chunk_index": 0,
+      "content_hash": "47b2e2152ff70b2405ba868cc628108e8d2e364ae80a8674f63fbdfe4876ed1a",
+      "end_offset": 15,
+      "heading_path": "",
+      "start_offset": 0,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 1,
+      "content_hash": "6ab630594b4d0e9ecdb808140d4d2fa30f1a6e6cdb4da644ed69432749226442",
+      "end_offset": 2015,
+      "heading_path": "",
+      "start_offset": 15,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 2,
+      "content_hash": "6ab630594b4d0e9ecdb808140d4d2fa30f1a6e6cdb4da644ed69432749226442",
+      "end_offset": 4015,
+      "heading_path": "",
+      "start_offset": 2015,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 3,
+      "content_hash": "a0fb12a9557279ea500c320a67fc9ed6e5f99a1a001eb6c7d83087e2f8a8d85d",
+      "end_offset": 5035,
+      "heading_path": "",
+      "start_offset": 3895,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 4,
+      "content_hash": "5c0e0ea421571c300b5df6aec0a118b5c3dc02e0683a546341d5efc689df2f58",
+      "end_offset": 7035,
+      "heading_path": "",
+      "start_offset": 5035,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 5,
+      "content_hash": "016bc3e838ab49344969189a82cf2da46089b74711e6301ab852d508bb2d5c47",
+      "end_offset": 7549,
+      "heading_path": "",
+      "start_offset": 7035,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 6,
+      "content_hash": "89059f565b6750a9441dd4a9cbc55ca67e2458b0dcb51ca1a1c0eb71b5191bc3",
+      "end_offset": 9235,
+      "heading_path": "",
+      "start_offset": 7549,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 7,
+      "content_hash": "86bf2477a94bc9ab0f28ee5ec918fee329950fb7686b6fe1ba5f7bf781eb4bb4",
+      "end_offset": 9695,
+      "heading_path": "",
+      "start_offset": 9236,
+      "synthetic_prefix": false
+    }
+  ],
+  "fixture": "long-document.md",
+  "params": {
+    "chunker_fingerprint": "a8be9d171625a491a4ee792027ba6bea49b1232f12f30b6d0c73e683b5a21e70",
+    "max": 2000,
+    "min": 100,
+    "overlap": 120,
+    "separators": [
+      "\n\n",
+      "\n",
+      "。",
+      "！",
+      "？",
+      "；",
+      ". ",
+      "! ",
+      "? ",
+      "; "
+    ],
+    "size": 800
+  },
+  "strategy": "paragraph"
+}

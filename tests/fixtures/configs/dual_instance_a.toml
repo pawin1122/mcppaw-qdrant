@@ -1,0 +1,23 @@
+# Dual-instance fixture A: same knowledge base and collection, own instance ID.
+
+[instance]
+id = "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa"
+
+[knowledge_base]
+name = "共享知识库"
+
+[qdrant]
+url = "http://127.0.0.1:6333"
+
+[[channels]]
+name = "embedding-primary"
+base_url = "http://127.0.0.1:18080"
+protocol = "openai_embeddings"
+capabilities = ["embedding"]
+embedding_model = "fake-embedding-model"
+embedding_dim = 1024
+
+[embedding]
+channel = "embedding-primary"
+model = "fake-embedding-model"
+dim = 1024

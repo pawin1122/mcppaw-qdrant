@@ -1,0 +1,321 @@
+{
+  "$defs": {
+    "ChunksStats": {
+      "additionalProperties": false,
+      "properties": {
+        "total": {
+          "title": "Total",
+          "type": "integer"
+        },
+        "visible": {
+          "title": "Visible",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "visible",
+        "total"
+      ],
+      "title": "ChunksStats",
+      "type": "object"
+    },
+    "DocumentsStats": {
+      "additionalProperties": false,
+      "properties": {
+        "deleting": {
+          "title": "Deleting",
+          "type": "integer"
+        },
+        "failed": {
+          "title": "Failed",
+          "type": "integer"
+        },
+        "processing": {
+          "title": "Processing",
+          "type": "integer"
+        },
+        "ready": {
+          "title": "Ready",
+          "type": "integer"
+        },
+        "total": {
+          "title": "Total",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "ready",
+        "processing",
+        "failed",
+        "deleting",
+        "total"
+      ],
+      "title": "DocumentsStats",
+      "type": "object"
+    },
+    "EmbeddingStats": {
+      "additionalProperties": false,
+      "properties": {
+        "dim": {
+          "title": "Dim",
+          "type": "integer"
+        },
+        "distance": {
+          "enum": [
+            "Cosine",
+            "Dot"
+          ],
+          "title": "Distance",
+          "type": "string"
+        },
+        "fingerprint_short": {
+          "title": "Fingerprint Short",
+          "type": "string"
+        },
+        "model": {
+          "title": "Model",
+          "type": "string"
+        },
+        "vector_name": {
+          "title": "Vector Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "model",
+        "dim",
+        "fingerprint_short",
+        "vector_name",
+        "distance"
+      ],
+      "title": "EmbeddingStats",
+      "type": "object"
+    },
+    "ErrorBody": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/ErrorCode"
+        },
+        "details": {
+          "additionalProperties": {
+            "$ref": "#/$defs/JSONValue"
+          },
+          "title": "Details",
+          "type": "object"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        },
+        "retryable": {
+          "title": "Retryable",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "code",
+        "message",
+        "retryable",
+        "details"
+      ],
+      "title": "ErrorBody",
+      "type": "object"
+    },
+    "ErrorCode": {
+      "enum": [
+        "CONFIG_INVALID",
+        "ORIGIN_REJECTED",
+        "REQUEST_TOO_LARGE",
+        "QDRANT_REQUEST_TOO_LARGE",
+        "REQUEST_TIMEOUT",
+        "BUSY",
+        "INTERNAL_ERROR",
+        "INVALID_ARGUMENT",
+        "INVALID_CURSOR",
+        "UNSUPPORTED_FILE_TYPE",
+        "UNSUPPORTED_ENCODING",
+        "EMPTY_CONTENT",
+        "FILE_TOO_LARGE",
+        "CHUNKING_FAILED",
+        "CONFLICT",
+        "DUPLICATE",
+        "QDRANT_UNAVAILABLE",
+        "QDRANT_AUTH_FAILED",
+        "QDRANT_TLS_ERROR",
+        "QDRANT_TIMEOUT",
+        "QDRANT_ERROR",
+        "COLLECTION_NOT_FOUND",
+        "COLLECTION_INCOMPATIBLE",
+        "MANIFEST_MISSING",
+        "SCHEMA_MISMATCH",
+        "DIMENSION_MISMATCH",
+        "CHUNKER_MISMATCH",
+        "DATA_INCONSISTENT",
+        "MODEL_MISMATCH",
+        "EMBEDDING_UNAVAILABLE",
+        "EMBEDDING_TIMEOUT",
+        "EMBEDDING_BAD_RESPONSE",
+        "RERANK_UNAVAILABLE",
+        "RERANK_TIMEOUT",
+        "RERANK_BAD_RESPONSE",
+        "CHANNEL_CIRCUIT_OPEN"
+      ],
+      "title": "ErrorCode",
+      "type": "string"
+    },
+    "ErrorEnvelope": {
+      "additionalProperties": false,
+      "properties": {
+        "error": {
+          "$ref": "#/$defs/ErrorBody"
+        },
+        "ok": {
+          "const": false,
+          "title": "Ok",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "ok",
+        "error"
+      ],
+      "title": "ErrorEnvelope",
+      "type": "object"
+    },
+    "GetStatsData": {
+      "additionalProperties": false,
+      "properties": {
+        "chunker_fingerprint_short": {
+          "title": "Chunker Fingerprint Short",
+          "type": "string"
+        },
+        "chunks": {
+          "$ref": "#/$defs/ChunksStats"
+        },
+        "collection": {
+          "title": "Collection",
+          "type": "string"
+        },
+        "documents": {
+          "$ref": "#/$defs/DocumentsStats"
+        },
+        "embedding": {
+          "$ref": "#/$defs/EmbeddingStats"
+        },
+        "knowledge_base": {
+          "title": "Knowledge Base",
+          "type": "string"
+        },
+        "latest_ready_created_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Latest Ready Created At"
+        },
+        "latest_ready_updated_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Latest Ready Updated At"
+        },
+        "payload_index_version": {
+          "title": "Payload Index Version",
+          "type": "integer"
+        },
+        "program_version": {
+          "title": "Program Version",
+          "type": "string"
+        },
+        "schema_version": {
+          "title": "Schema Version",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "knowledge_base",
+        "collection",
+        "schema_version",
+        "payload_index_version",
+        "program_version",
+        "documents",
+        "chunks",
+        "latest_ready_created_at",
+        "latest_ready_updated_at",
+        "embedding",
+        "chunker_fingerprint_short"
+      ],
+      "title": "GetStatsData",
+      "type": "object"
+    },
+    "JSONValue": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "integer"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "boolean"
+        },
+        {
+          "items": {
+            "$ref": "#/$defs/JSONValue"
+          },
+          "type": "array"
+        },
+        {
+          "additionalProperties": {
+            "$ref": "#/$defs/JSONValue"
+          },
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "SuccessEnvelope_GetStatsData_": {
+      "additionalProperties": false,
+      "properties": {
+        "data": {
+          "$ref": "#/$defs/GetStatsData"
+        },
+        "ok": {
+          "const": true,
+          "title": "Ok",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "ok",
+        "data"
+      ],
+      "title": "SuccessEnvelope[GetStatsData]",
+      "type": "object"
+    }
+  },
+  "anyOf": [
+    {
+      "$ref": "#/$defs/SuccessEnvelope_GetStatsData_"
+    },
+    {
+      "$ref": "#/$defs/ErrorEnvelope"
+    }
+  ],
+  "type": "object"
+}

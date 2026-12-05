@@ -1,0 +1,145 @@
+{
+  "chunks": [
+    {
+      "chunk_index": 0,
+      "content_hash": "3d997bce2bbc38127e0e10301632abe266a53444bac3baa7c9b18403c750243e",
+      "end_offset": 800,
+      "heading_path": "",
+      "start_offset": 0,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 1,
+      "content_hash": "08a2b3ffc61a1c44d8f4e88980353dbc7b5aec5a7c8f0bc98119e06275442837",
+      "end_offset": 1480,
+      "heading_path": "",
+      "start_offset": 680,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 2,
+      "content_hash": "08a2b3ffc61a1c44d8f4e88980353dbc7b5aec5a7c8f0bc98119e06275442837",
+      "end_offset": 2160,
+      "heading_path": "",
+      "start_offset": 1360,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 3,
+      "content_hash": "08a2b3ffc61a1c44d8f4e88980353dbc7b5aec5a7c8f0bc98119e06275442837",
+      "end_offset": 2840,
+      "heading_path": "",
+      "start_offset": 2040,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 4,
+      "content_hash": "08a2b3ffc61a1c44d8f4e88980353dbc7b5aec5a7c8f0bc98119e06275442837",
+      "end_offset": 3520,
+      "heading_path": "",
+      "start_offset": 2720,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 5,
+      "content_hash": "08a2b3ffc61a1c44d8f4e88980353dbc7b5aec5a7c8f0bc98119e06275442837",
+      "end_offset": 4200,
+      "heading_path": "",
+      "start_offset": 3400,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 6,
+      "content_hash": "08a2b3ffc61a1c44d8f4e88980353dbc7b5aec5a7c8f0bc98119e06275442837",
+      "end_offset": 4880,
+      "heading_path": "",
+      "start_offset": 4080,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 7,
+      "content_hash": "db278c69f840d69c09952fe9ed1beb9413be42945baf6c224b3dc9c36b573818",
+      "end_offset": 5560,
+      "heading_path": "",
+      "start_offset": 4760,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 8,
+      "content_hash": "20885ae2150992180a94350ef60c6d8a1599899bcd2752d3392f8ad591ddd8b1",
+      "end_offset": 6240,
+      "heading_path": "",
+      "start_offset": 5440,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 9,
+      "content_hash": "20885ae2150992180a94350ef60c6d8a1599899bcd2752d3392f8ad591ddd8b1",
+      "end_offset": 6920,
+      "heading_path": "",
+      "start_offset": 6120,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 10,
+      "content_hash": "58a66a046e6aa4a3e8b86506d4f6ae066eb9433f8cabc3c3fc59646851bfeaf0",
+      "end_offset": 7585,
+      "heading_path": "",
+      "start_offset": 6800,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 11,
+      "content_hash": "1b1224bbeae2917e08f7dc543cb17939c74942e6d1f0dac3a5358ec798218e65",
+      "end_offset": 8248,
+      "heading_path": "",
+      "start_offset": 7465,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 12,
+      "content_hash": "bb965d4a1671bd6eb5ab7e846c50592cc3c648f396a44ad34394cecb07109eda",
+      "end_offset": 8920,
+      "heading_path": "",
+      "start_offset": 8128,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 13,
+      "content_hash": "a734ee90ac2afd822124f24fafcd821f293efa362453c2dbee93e8a77fce8ca8",
+      "end_offset": 9599,
+      "heading_path": "",
+      "start_offset": 8800,
+      "synthetic_prefix": false
+    },
+    {
+      "chunk_index": 14,
+      "content_hash": "8289b7f05d227f7502fc9cd9eeecb1d3e49edc93b0feddd82827d2113c0adcf2",
+      "end_offset": 9695,
+      "heading_path": "",
+      "start_offset": 9479,
+      "synthetic_prefix": false
+    }
+  ],
+  "fixture": "long-document.md",
+  "params": {
+    "chunker_fingerprint": "22d77f2a66c642423fc18d7e072041a779b5a344ffa22e8a693bc89253b12643",
+    "max": 2000,
+    "min": 100,
+    "overlap": 120,
+    "separators": [
+      "\n\n",
+      "\n",
+      "。",
+      "！",
+      "？",
+      "；",
+      ". ",
+      "! ",
+      "? ",
+      "; "
+    ],
+    "size": 800
+  },
+  "strategy": "fixed"
+}

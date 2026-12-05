@@ -1,0 +1,15 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "document_id": {
+      "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+      "title": "Document Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "document_id"
+  ],
+  "title": "DeleteDocumentInput",
+  "type": "object"
+}
